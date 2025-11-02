@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suscripción a Promociones | MendoZandwich</title>
+    <link rel="stylesheet" href="stylesheets/styleSuscripcion.css">
+</head>
+
+<body class="suscripcion-body">
+
+    <div class="suscripcion-overlay">
+        <div class="suscripcion-container">
+            <h2>Suscribite a nuestras <span>Promociones Exclusivas</span></h2>
+            <p>Recibí descuentos, novedades y noticias deliciosas directamente en tu correo.</p>
+
+            <form class="suscripcion-form" action="php/guardar_suscripcion.php" method="POST">
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo" placeholder="Tu email" required>
+
+                <label for="numero">Número de teléfono</label>
+                <input type="tel" id="numero" name="numero" placeholder="+54 9 261..." required>
+
+                <label for="direccion">Dirección</label>
+                <input type="text" id="direccion" name="direccion" placeholder="Calle, número, ciudad">
+
+                <label for="mensaje">Mensaje (opcional)</label>
+                <textarea id="mensaje" name="mensaje" rows="4" placeholder="Contanos tus gustos..."></textarea>
+
+                <button type="submit" class="btn-enviar">Suscribirme</button>
+                <a href="index.html" class="btn-volver">Volver al inicio</a>
+            </form>
+        </div>
+    </div>
+
+</body>
+
+</html>

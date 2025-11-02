@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MendoZandwich</title>
+    <link href="stylesheets/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="logo">MendoZandwich</div>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="suscripcion.html" id="pagSuscripcion" class="btn-suscripcion">Suscripción a Promociones</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <div class="hero-text">
+            <h1>Preparados con <span>Amor y Sabor</span></h1>
+            <p>Experimentá la combinación perfecta de ingredientes artesanales y recetas tradicionales. Cada sándwich en
+                MendoZandwich es una obra maestra elaborada con ingredientes de primera calidad y servida con un cuidado
+                excepcional </p>
+        </div>
+        <img src="images/pexels-erin-wang-385309-1647163.jpg" alt="sandwich">
+    </section>
+
+    <div class="features">
+        <div>15+<br><small>Sándwiches Especiales</small></div>
+        <div>5★<br><small>Calificación de Clientes</small></div>
+        <div>Fresco<br><small>Ingredientes del Día</small></div>
+    </div>
+
+    <section class="section" id="nosotros">
+        <h2>Excelencia en Cada Mordida</h2>
+        <div class="section-content">
+            <div class="section-text">
+                <p>En MendoZandwich creemos que la buena comida une a las personas. Desde nuestros inicios, nos
+                    dedicamos a servir sándwiches excepcionales con ingredientes frescos y técnicas tradicionales
+                    heredadas.</p>
+                <p>Nos comprometemos con la calidad: ingredientes locales, preparación diaria y sabor sin compromisos.
+                    Cada sándwich cuenta una historia de dedicación y pasión.</p>
+            </div>
+            <div class="section-images">
+                <img src="images/pexels-angele-j-35172-139746.jpg" alt="food">
+                <img src="images/pexels-valeriya-1639557.jpg" alt="restaurant">
+            </div>
+        </div>
+
+        <div class="info-icons">
+            <div><span>⏰</span>Fresco Diario<br><small>Ingredientes preparados cada mañana</small></div>
+            <div><span>🏅</span>Premiados<br><small>Reconocidos por la excelencia local</small></div>
+            <div><span>❤️</span>Con Cariño<br><small>Cada sándwich hecho con pasión</small></div>
+        </div>
+    </section>
+
+    <!--  
+CALCULADORA  
+\-->
+
+    <section class="section pedido" id="pedido">
+        <h2>Armá tu pedido</h2>
+        <p>Elegí tu producto, agregá extras y mirá el total al instante.</p>
+
+        <div class="pedido-grid">
+            <div class="catalogo">
+                <img src="images/catalogo de productos.png" alt="Catálogo de productos MendoZandwich">
+            </div>
+
+            <div class="pedido-calculadora">
+                <form action="php/guardar_pedido.php" method="POST">
+                    <label for="producto">Producto:</label>
+                    <select id="producto" name="producto" aria-label="Producto">
+                        <option value="Hamburguesa clásica" data-precio="8000">Hamburguesa clásica — $8.000</option>
+                        <option value="Sándwich de pollo" data-precio="9500">Sándwich de pollo — $9.500</option>
+                        <option value="Sándwich de jamón" data-precio="12200">Sándwich de jamón — $12.200</option>
+                        <option value="Sándwich vegetariano" data-precio="11000">Sándwich vegetariano — $11.000</option>
+                    </select>
+
+                    <label for="cantidad">Cantidad:</label>
+                    <input type="number" id="cantidad" name="cantidad" min="1" value="1" aria-label="Cantidad">
+
+                    <fieldset class="extras-fieldset">
+                        <legend>Extras</legend>
+                        <label><input type="checkbox" class="extra" data-price="2500" id="papas"> Papas fritas +
+                            $2.500</label>
+                        <label><input type="checkbox" class="extra" data-price="3000" id="bebida"> Bebida +
+                            $3.000</label>
+                        <label><input type="checkbox" class="extra" data-price="800" id="aderezo"> Aderezo extra +
+                            $800</label>
+                    </fieldset>
+
+                    <label class="iva-label"><input type="checkbox" id="incluirIva" checked> Incluir IVA (21%)</label>
+
+                    <div class="resumen">
+                        <div>Subtotal: <span id="subtotal">$0</span></div>
+                        <div>IVA (21%): <span id="ivaMonto">$0</span></div>
+                        <div class="total">Total: <strong id="total">$0</strong></div>
+                    </div>
+
+                    <input type="hidden" name="total" id="inputTotal" value="0">
+
+                    <button type="submit" class="btn-enviar-pedido">Enviar pedido</button>
+                </form>
+            </div>
+    </section>
+
+    <footer id="ubicacion">
+        <div>
+            <h4>MendoZandwich</h4>
+            <p>Creando sándwiches excepcionales con ingredientes premium.</p>
+        </div>
+        <div>
+            <h4>Contacto</h4>
+            <p>(261) 123-PRINCIPAL<br>Línea Principal</p>
+            <p>(261) 123-PEDIR<br>Pedidos Online</p>
+            <p>@mendozandwich<br>Seguinos para promos</p>
+        </div>
+        <div>
+            <h4>Dónde Estamos</h4>
+            <p>123 Sandwich Street<br>San Martin<br>Godoy Cruz</p>
+        </div>
+        <div>
+            <h4>Horarios</h4>
+            <p>Lunes - Viernes<br>10:00 - 21:00</p>
+            <p>Sábado<br>10:00 - 22:00</p>
+            <p>Domingo<br>11:00 - 20:00</p>
+        </div>
+    </footer>
+
+    <div class="footer-bottom">
+        © 2025 MendoZandwich. Todos los derechos reservados. Hecho con esfuerzo para los amantes del
+        sándwich. | Política de Privacidad
+    </div>
+
+    <a href="#pedido" class="boton-flotante">Armar pedido</a>
+
+    <script src="js/calculadora.js"></script>
+</body>
+
+</html>

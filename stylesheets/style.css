@@ -1,0 +1,392 @@
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Inter', sans-serif;
+    }
+
+    body {
+        background: #fffaf0;
+        color: #333;
+        line-height: 1.6;
+    }
+
+    header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background-color: white;
+        z-index: 1000;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 30px;
+    }
+
+    #pagRegistro {
+        color: #f57c00;
+    }
+
+    .logo {
+        font-weight: bold;
+        font-size: 1.5rem;
+    }
+
+    nav a {
+        margin-left: 1.5rem;
+        text-decoration: none;
+        color: #333;
+    }
+
+    .hero {
+        margin-top: 100px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 4rem 2rem;
+        background: #fff3e0;
+    }
+
+    .hero-text {
+        max-width: 50%;
+    }
+
+    .hero-text h1 {
+        font-size: 2.5rem;
+        color: #111;
+    }
+
+    .hero-text h1 span {
+        color: #f57c00;
+    }
+
+    .hero-text p {
+        margin: 1rem 0;
+        font-size: 1.1rem;
+    }
+
+    .hero-buttons button {
+        padding: 0.8rem 1.5rem;
+        border: none;
+        margin-right: 1rem;
+        cursor: pointer;
+        border-radius: 5px;
+        font-weight: bold;
+    }
+
+    .btn-suscripcion {
+        background-color: #f57c00;
+        color: white !important;
+        padding: 0.5rem 1rem;
+        border-radius: 25px;
+        font-weight: bold;
+        transition: all 0.3s ease;
+        margin-left: 1rem;
+    }
+
+    .btn-suscripcion:hover {
+        background-color: #e65100;
+    }
+
+    .btn-primary {
+        background-color: #f57c00;
+        color: white;
+    }
+
+    .btn-outline {
+        background: none;
+        border: 2px solid #f57c00;
+        color: #f57c00;
+    }
+
+    .hero img {
+        max-width: 45%;
+        border-radius: 15px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .features {
+        display: flex;
+        justify-content: space-around;
+        padding: 2rem;
+        text-align: center;
+    }
+
+    .features div {
+        font-weight: bold;
+        color: #f57c00;
+    }
+
+    .section {
+        padding: 4rem 2rem;
+        background: #fff;
+    }
+
+    .section h2 {
+        font-size: 2rem;
+        margin-bottom: 1rem;
+    }
+
+    .section-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .section-text {
+        max-width: 50%;
+    }
+
+    .section-text p {
+        margin-bottom: 1rem;
+    }
+
+    .section-images img {
+        max-width: 250px;
+        border-radius: 10px;
+        margin-left: 1rem;
+    }
+
+    .info-icons {
+        display: flex;
+        justify-content: space-around;
+        margin-top: 2rem;
+    }
+
+    .info-icons div {
+        text-align: center;
+        width: 30%;
+    }
+
+    .info-icons span {
+        font-size: 2rem;
+        display: block;
+        margin-bottom: 0.5rem;
+        color: #f57c00;
+    }
+
+    footer {
+        background-color: #1c1c1c;
+        color: #f0f0f0;
+        padding: 3rem 2rem 2rem;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        border-top: 4px solid #f57c00;
+    }
+
+    footer div {
+        width: 22%;
+        min-width: 180px;
+        margin-bottom: 1.5rem;
+    }
+
+    footer h4 {
+        margin-bottom: 0.8rem;
+        font-size: 1.1rem;
+        color: #f57c00;
+    }
+
+    footer p,
+    footer a {
+        color: #ccc;
+        font-size: 0.9rem;
+        line-height: 1.4;
+        text-decoration: none;
+    }
+
+    .footer-bottom {
+        background-color: #121212;
+        color: #aaa;
+        text-align: center;
+        padding: 1rem 2rem;
+        font-size: 0.8rem;
+        border-top: 1px solid #333;
+    }
+
+    .footer-bottom .btn-reserva {
+        display: inline-block;
+        margin-top: 1rem;
+        background-color: #f57c00;
+        color: white;
+        padding: 0.6rem 1.2rem;
+        border-radius: 25px;
+        font-weight: bold;
+        text-decoration: none;
+        transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    .footer-bottom .btn-reserva:hover {
+        background-color: #e65100;
+        transform: scale(1.05);
+    }
+
+    @media (max-width: 880px) {
+        footer {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        footer div {
+            width: 100%;
+        }
+
+        .footer-bottom {
+            padding: 1.5rem 1rem;
+        }
+    }
+
+    .boton-flotante {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background-color: #f57c00;
+        color: white;
+        padding: 0.8rem 1.4rem;
+        font-size: 1rem;
+        font-weight: bold;
+        border-radius: 25px;
+        text-decoration: none;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        z-index: 1001;
+        transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    .boton-flotante:hover {
+        background-color: #e65100;
+        transform: scale(1.05);
+    }
+
+    /* css de calculadora de pedido */
+
+    .pedido {
+        background: #fff3e0;
+        border-top: 2px solid #f57c00;
+        padding: 3rem 2rem;
+        text-align: center;
+    }
+
+    .pedido-grid {
+        display: flex;
+        gap: 2rem;
+        justify-content: center;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        margin-top: 1.2rem;
+    }
+
+    .catalogo img {
+        max-width: 420px;
+        width: 100%;
+        border-radius: 12px;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+        background: #fff;
+        padding: 8px;
+    }
+
+    .pedido-calculadora {
+        width: 340px;
+        background: #ffffff;
+        padding: 1.6rem;
+        border-radius: 12px;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+        text-align: left;
+    }
+
+    .pedido-calculadora label {
+        display: block;
+        margin-top: 0.8rem;
+        font-weight: 600;
+        color: #333;
+    }
+
+    .pedido-calculadora select,
+    .pedido-calculadora input[type="number"] {
+        width: 100%;
+        padding: 0.5rem;
+        margin-top: 0.35rem;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+        font-size: 1rem;
+    }
+
+    .extras-fieldset {
+        margin-top: 0.8rem;
+        border: none;
+        padding: 0;
+    }
+
+    .extras-fieldset label {
+        display: block;
+        font-weight: 500;
+        margin-top: 0.35rem;
+    }
+
+    .iva-label {
+        display: block;
+        margin-top: 0.8rem;
+        font-weight: 600;
+    }
+
+    .resumen {
+        margin-top: 1rem;
+        background: #fff8f2;
+        border: 1px dashed #f2a24a;
+        padding: 0.8rem;
+        border-radius: 8px;
+        color: #333;
+    }
+
+    .resumen div {
+        margin-top: 0.4rem;
+    }
+
+    .resumen .total {
+        margin-top: 0.6rem;
+        font-size: 1.1rem;
+        color: #f57c00;
+    }
+
+    .nota {
+        margin-top: 0.6rem;
+        font-size: 0.85rem;
+        color: #666;
+    }
+
+
+    @media (max-width: 880px) {
+        .pedido-grid {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .pedido-calculadora {
+            width: 92%;
+        }
+
+        .catalogo img {
+            max-width: 90%;
+        }
+    }
+
+    .btn-enviar-pedido {
+        display: block;
+        width: 100%;
+        margin-top: 1rem;
+        background-color: #f57c00;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        padding: 0.8rem;
+        font-size: 1rem;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    .btn-enviar-pedido:hover {
+        background-color: #e65100;
+        transform: translateY(-2px);
+    }
