@@ -22,7 +22,13 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $stmt->bind_param("sid", $producto, $cantidad, $total);
 
     if ($stmt->execute()) {
-        echo "<script>alert('Pedido guardado correctamente'); window.location.href='../index.html';</script>";
+        $params = http_build_query([
+            'producto' => $producto,
+            'cantidad' => $cantidad,
+            'total'    => $total,
+        ]);
+        header("Location: ../confirmacion.html?" . $params);
+        exit;
     } else {
         echo "<script>alert('Error al guardar el pedido: " . $stmt->error . "'); window.history.back();</script>";
     }

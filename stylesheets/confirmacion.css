@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #fffaf0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.card {
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.1);
+    max-width: 480px;
+    width: 100%;
+    overflow: hidden;
+    animation: slideUp 0.5s ease both;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card-header {
+    background: linear-gradient(135deg, #f57c00, #e65100);
+    padding: 2.5rem 2rem 2rem;
+    text-align: center;
+}
+
+.checkmark {
+    width: 64px;
+    height: 64px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    margin: 0 auto 1rem;
+    animation: pop 0.4s 0.3s ease both;
+}
+
+@keyframes pop {
+    from { transform: scale(0); }
+    to   { transform: scale(1); }
+}
+
+.card-header h1 {
+    font-family: 'Playfair Display', serif;
+    color: #fff;
+    font-size: 1.8rem;
+    line-height: 1.2;
+}
+
+.card-header p {
+    color: rgba(255, 255, 255, 0.85);
+    margin-top: 0.4rem;
+    font-size: 0.95rem;
+}
+
+.card-body {
+    padding: 2rem;
+}
+
+.nota {
+    background: #f9f9f9;
+    border-radius: 10px;
+    padding: 0.9rem 1rem;
+    font-size: 0.88rem;
+    color: #666;
+    display: flex;
+    gap: 0.5rem;
+    align-items: flex-start;
+}
+
+.nota-icon {
+    font-size: 1rem;
+    flex-shrink: 0;
+    margin-top: 0.1rem;
+}
+
+.actions {
+    display: flex;
+    gap: 0.8rem;
+    margin-top: 1.5rem;
+}
+
+.btn-primary {
+    flex: 1;
+    background: #f57c00;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 0.85rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+    transition: background 0.25s ease, transform 0.15s ease;
+    display: block;
+}
+
+.btn-primary:hover {
+    background: #e65100;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    flex: 1;
+    background: none;
+    color: #f57c00;
+    border: 2px solid #f57c00;
+    border-radius: 10px;
+    padding: 0.85rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+    transition: all 0.25s ease;
+    display: block;
+}
+
+.btn-secondary:hover {
+    background: #fff3e0;
+}
+
+.logo {
+    text-align: center;
+    margin-top: 1.5rem;
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: #bbb;
+    letter-spacing: 0.05em;
+}
